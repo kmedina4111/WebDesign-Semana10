@@ -1,0 +1,46 @@
+body, ul {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #CD5C5C; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px; 
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+ul {
+    width: 187px;
+    list-style: none;      
+}
+
+.boton {
+    display: block;       
+    float: left;           
+    width: 187px;
+    height: 32px;
+    background-color: blueviolet;
+    border-radius: 10px;   
+    margin: 8px;           
+    text-align: center;
+    padding-top: 15px;     
+    color: white;
+    text-decoration: none; 
+    /* NOTA DE DESARROLLO FUTURO:
+       Para sustituir el color plano por imagen de fondo, descomenta la siguiente línea:
+       background-image: url('../img/sinActivar.png'); 
+       background-size: cover; */
+}
+.boton:hover {
+    background-color: #aa7ed4; 
+    color: black;             
+    /* NOTA DE DESARROLLO FUTURO:
+       Para sustituir el color plano hover por imagen de fondo, descomenta la siguiente línea:
+       background-image: url('../img/activado.png'); */
+}

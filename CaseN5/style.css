@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.contenedor-tabla {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.tabla-destacada {
+    width: 100%;
+    border-collapse: separate; /* Permite que funcionen los border-radius en celdas */
+    border-spacing: 0;         
+    text-align: center;
+}
+
+.tabla-destacada th, 
+.tabla-destacada td {
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    font-size: 18px;
+}
+
+/* Eliminar el borde derecho en la última columna */
+.tabla-destacada th:last-child, 
+.tabla-destacada td:last-child {
+    border-right: none;
+}
+
+/* Eliminar el borde inferior en la última fila (tfoot) */
+.tabla-destacada tfoot td {
+    border-bottom: none;
+}
+
+.tabla-destacada th {
+    background-color: #ededed;
+    color: #4b5563;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.tabla-destacada th:first-child {
+    border-top-left-radius: 12px;
+}
+.tabla-destacada th:last-child {
+    border-top-right-radius: 12px;
+}
+
+.tabla-destacada tfoot td:first-child {
+    border-bottom-left-radius: 12px;
+}
+.tabla-destacada tfoot td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+/* Filas alternas de fondo gris suave para las columnas estándar */
+.tabla-destacada tbody tr {
+    background-color: #f9fafb;
+}
+
+.tabla-destacada .col-enterprise {
+    background-color: #e8f9d4;
+    color: #3f6212;            
+}
+
+.tabla-destacada th.col-enterprise {
+    background-color: #dcedc8; 
+}
+
+.icon-check {
+    color: #4ade80;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.icon-cross {
+    color: #f87171; 
+    font-size: 20px;
+}
+
+/* Simulación de la cinta/badge azul con el numero de la imagen */
+.badge-ribbon {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+    border: 2px solid #bfdbfe;
+    padding: 4px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    position: relative;
+}

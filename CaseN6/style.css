@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8fafc;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+/* Contenedor que agrupa y sitúa los divs en horizontal */
+.flex-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+}
+
+.caja-base {
+    width: 240px;
+    height: 300px;
+    margin: 18px;
+    padding: 8px;
+    border: 3px solid azul; 
+    border-color: blue; 
+    background-color: #ffffff;
+}
+
+#div1 {
+    overflow: hidden;
+    white-space: nowrap;        /* Fuerza a que el texto se mantenga en una sola línea */
+    text-overflow: ellipsis;    /* Agrega los puntos suspensivos al final */
+}
+
+#div1 p {
+    line-height: 1.05; /* 5% superior a lo normal (1.0 = 100%) */
+}
+
+#div1 .destacado-rojo {
+    font-size: 18px;
+    text-shadow: 3px 3px 0px red;
+}
+
+#div2 {
+    overflow: hidden; /* El excedente no se muestra aunque rebase */
+}
+
+#div2 p {
+    line-height: 1.10; /* 10% superior a lo normal */
+}
+
+#div2 .destacado-azul {
+    font-size: 18px;
+    text-shadow: -3px 3px 0px blue;
+}
+
+#div3 {
+    text-align: justify;    
+    color: #8B4513;           
+    overflow: hidden;          
+}
+
+#div3 p {
+    line-height: 1.20; /* 20% superior a lo normal */
+}
+
+#div3 .destacado-verde {
+    font-size: 18px;
+    text-shadow: 0 0 8px green;
+}

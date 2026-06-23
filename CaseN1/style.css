@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0; 
+}
+
+.page {
+    width: 80%;
+    margin: 2em auto;
+    padding: 1em;
+    border: solid;
+    border-radius: 2em;
+}
+
+.boton {
+    margin: 1em 0.3em;
+    display: inline-block;
+    background: green;
+    line-height: 3em;
+    height: 3em;
+    padding: 0 1.5em;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 2em;
+}
+
+a:hover {
+    opacity: 0.8;
+    /*background-color: green;*/
+    color: black;
+}
+
+a:active {
+    transform: scale(.95);
+}

@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef2f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 100% de la altura de la ventana del navegador */
+    min-height: 100vh; 
+    padding: 2rem; 
+}
+
+.page {
+    /* vw: El ancho máximo se define de manera fluida según el ancho de la pantalla */
+    width: 90vw; 
+    max-width: 50rem; /* Equivale a 800px */
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background: #f8fafc;
+    border-radius: 2rem;
+    
+    box-shadow:
+        0 0.625rem 1.875rem rgba(0, 0, 0, 0.05),
+        0 0.0625rem 0.1875rem rgba(0, 0, 0, 0.02),
+        inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.8),
+        inset 0 0.25rem 0.625rem rgba(0, 0, 0, 0.03);
+}
+
+h1 {
+    font-size: 2.5rem; 
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 1.2rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    text-shadow:
+        0 0.0625rem 0 #cbd5e1,
+        0 0.125rem 0 #94a3b8,
+        0 0.1875rem 0 #64748b,
+        0 0.25rem 0 #475569,
+        0 0.3125rem 0 rgba(0, 0, 0, 0.1),
+        0 0.375rem 0.0625rem rgba(0, 0, 0, 0.1),
+        0 0.625rem 0.625rem rgba(0, 0, 0, 0.15);
+}
+
+p {
+    color: #4a5568;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+    font-size: 1rem;
+}
+
+.resaltado {
+    color: #1a202c;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 0.125rem 0.375rem;
+    border-radius: 0.25rem;
+    text-shadow: 0 0 0.5rem rgba(56, 189, 248, 0.6);
+}
+
+/* Contenedor de botones */
+.contenedor-botones {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2.5rem;
+}
+
+.boton {
+    display: inline-block;
+    font-size: 0.9rem;
+    height: 3.5em;
+    line-height: 3.5em;
+    padding: 0 2.5em;
+    border-radius: 3em; 
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.0625rem;
+    transition: all 0.25s ease;
+    background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+    /* Sombras internas para relieve */
+    box-shadow:
+        0 0.5em 1em rgba(21, 128, 61, 0.3),
+        inset 0 -0.25em 0 rgba(0, 0, 0, 0.2),
+        inset 0 0.125em 0 rgba(255, 255, 255, 0.4);
+}
+
+.boton:hover {
+    transform: translateY(-0.25em);
+    box-shadow:
+        0 0.75em 1.25em rgba(21, 128, 61, 0.4),
+        inset 0 -0.25em 0 rgba(0, 0, 0, 0.2),
+        inset 0 0.125em 0 rgba(255, 255, 255, 0.4);
+}
+
+.boton:active {
+    transform: translateY(0.125em);
+    box-shadow:
+        0 0.125em 0.25em rgba(21, 128, 61, 0.2),
+        inset 0 0.25em 0.375em rgba(0, 0, 0, 0.4),
+        inset 0 -0.0625em 0 rgba(255, 255, 255, 0.2);
+}
